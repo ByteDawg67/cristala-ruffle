@@ -31,8 +31,7 @@ No tiene relación con gamesow ni con el proyecto Ruffle.
 3. La primera vez el navegador pregunta si la página puede conectar con aplicaciones de tu
    dispositivo. Dile que sí. Si eliges «solo esta vez», volverá a preguntar y mientras tanto el
    juego no carga: mejor déjalo en **Permitir** desde el icono que hay a la izquierda de la
-   dirección > Configuración del sitio > **Aplicaciones en el dispositivo**. No es el permiso de
-   «Red local».
+   dirección > Configuración del sitio > **Aplicaciones en el dispositivo**.
 
 Para cerrar, cierra la pestaña y la ventana del puente.
 
